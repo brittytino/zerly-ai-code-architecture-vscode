@@ -19,7 +19,7 @@ import { ProviderKeyManager, Provider, RouteMode } from './providerKeyManager';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
-const ZERLY_ENDPOINT = 'https://zerly.tinobritty.me/api/v1/chat/completions';
+const ZERLY_ENDPOINT = 'https://zerly.tinobritty.in/api/v1/chat/completions';
 const ZERLY_DEFAULT_MODEL = 'zerly/zerlino-32b';
 
 const PROVIDER_ENDPOINTS: Record<Provider, string> = {

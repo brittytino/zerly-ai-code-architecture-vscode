@@ -139,7 +139,7 @@
           "type": "string",
           "default": "",
           "description": "Your Zerly API key. Obtained automatically when you connect via 'Zerly: Connect Zerly Account'. You can also paste it directly with 'Zerly: Paste Zerly API Key'.",
-          "markdownDescription": "Your Zerly API key from [zerly.tinobritty.me](https://zerly.tinobritty.me). Obtained automatically when you connect your account."
+          "markdownDescription": "Your Zerly API key from [zerly.tinobritty.in](https://zerly.tinobritty.in). Obtained automatically when you connect your account."
         },
         "zerly.enableRiskScanner": {
           "type": "boolean",

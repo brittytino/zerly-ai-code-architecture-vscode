@@ -114,7 +114,7 @@ describe('RequestRouter — zerly_default mode', () => {
     expect(result.requestId).toBe('test-req-id-001');
 
     const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
-    expect(url).toContain('zerly.tinobritty.me');
+    expect(url).toContain('zerly.tinobritty.in');
     const headers = init.headers as Record<string, string>;
     expect(headers['Authorization']).toBe('Bearer sk_zerly_test_key_12345');
     expect(headers['X-Request-Id']).toBe('test-req-id-001');

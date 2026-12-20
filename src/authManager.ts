@@ -13,7 +13,7 @@ import { ZerlyKeyManager, zerlyLog } from './zerlyKeyManager';
 
 const BACKEND_URL =
   vscode.workspace.getConfiguration("zerly").get<string>("apiUrl") ??
-  "https://zerly.tinobritty.me";
+  "https://zerly.tinobritty.in";
 
 const TOKEN_KEY = "zerly.authToken";
 const PLAN_KEY = "zerly.plan";

@@ -292,7 +292,7 @@ export class ZerlySidebarProvider implements vscode.WebviewViewProvider {
 
       case 'setApiKey': {
         const key = await vscode.window.showInputBox({
-          prompt: 'Enter your Zerly API key from zerly.tinobritty.me',
+          prompt: 'Enter your Zerly API key from zerly.tinobritty.in',
           password: true,
           placeHolder: 'sk_zerly_...',
         });
@@ -309,7 +309,7 @@ export class ZerlySidebarProvider implements vscode.WebviewViewProvider {
 
       case 'connectZerly': {
         const extId = vscode.extensions.getExtension('zerly.zerly-ai')?.id ?? 'zerly.zerly-ai';
-        const connectUrl = `https://zerly.tinobritty.me/connect?autoConnect=1&extensionId=${extId}&setupProviders=1`;
+        const connectUrl = `https://zerly.tinobritty.in/connect?autoConnect=1&extensionId=${extId}&setupProviders=1`;
         await vscode.env.openExternal(vscode.Uri.parse(connectUrl));
         break;
       }
@@ -445,7 +445,7 @@ export class ZerlySidebarProvider implements vscode.WebviewViewProvider {
     script-src 'nonce-${nonce}';
     font-src ${webview.cspSource} https://fonts.gstatic.com;
     img-src ${webview.cspSource} https: data:;
-    connect-src https://zerly.tinobritty.me;
+    connect-src https://zerly.tinobritty.in;
   ">
   <link rel="stylesheet" href="${styleUri}">
   <title>Zerly AI</title>
