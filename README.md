@@ -6,7 +6,7 @@ Zerly AI is an open-source developer intelligence assistant for VS Code. It help
 
 **Developer:** [Tino Britty](https://github.com/brittytino)  
 **License:** MIT — free to fork, use, and build on  
-**Issues / Feature requests:** [Open an issue](https://github.com/brittytino/zerly/issues)
+**Issues / Feature requests:** [Open an issue](https://github.com/brittytino/zerly-ai-code-architecture-vscode/issues)
 
 ---
 
@@ -121,7 +121,7 @@ zerly/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/brittytino/zerly.git
+git clone https://github.com/brittytino/zerly-ai-code-architecture-vscode.git
 cd zerly
 
 # 2. Install dependencies
@@ -155,7 +155,7 @@ Configure the backend via environment variables on your server or deployment pla
 
 Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
-- **Bug reports / feature requests:** [Open an issue](https://github.com/brittytino/zerly/issues)
+- **Bug reports / feature requests:** [Open an issue](https://github.com/brittytino/zerly-ai-code-architecture-vscode/issues)
 - **Pull requests:** Fork the repo, make your changes on a feature branch, then submit a PR against `main`
 
 ---
