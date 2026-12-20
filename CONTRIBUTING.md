@@ -17,7 +17,7 @@ Thank you for your interest in contributing! This document covers everything you
 
 ```bash
 # 1. Fork the repo on GitHub, then clone your fork
-git clone https://github.com/brittytino/zerly.git
+git clone https://github.com/brittytino/zerly-ai-code-architecture-vscode.git
 cd zerly
 
 # 2. Install all dependencies
@@ -98,7 +98,7 @@ The extension talks to the backend via `ZERLY_BACKEND_URL` (defaults to `https:/
 
 ## Reporting Bugs
 
-Use the [Bug Report template](https://github.com/brittytino/zerly/issues/new?template=bug_report.md).
+Use the [Bug Report template](https://github.com/brittytino/zerly-ai-code-architecture-vscode/issues/new?template=bug_report.md).
 
 Include:
 - Clear steps to reproduce
@@ -110,7 +110,7 @@ Include:
 
 ## Requesting Features
 
-Use the [Feature Request template](https://github.com/brittytino/zerly/issues/new?template=feature_request.md).
+Use the [Feature Request template](https://github.com/brittytino/zerly-ai-code-architecture-vscode/issues/new?template=feature_request.md).
 
 ---
 
