@@ -212,7 +212,7 @@ export class AIService {
             'Connect Zerly'
           ).then(action => {
             if (action === 'Connect Zerly') {
-              vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.me/connect'));
+              vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.in/connect'));
             }
           });
           return '⚠️ Invalid or unauthorized API key. Reconnect your account to continue.';

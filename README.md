@@ -2,7 +2,7 @@
 
 > **"Understand your code. Not just generate it."**
 
-Zerly AI is an open-source developer intelligence assistant for VS Code. It helps you understand codebases, visualize architecture, detect risks, explain selected code, and navigate unfamiliar projects — powered by [Zerlino](https://zerly.tinobritty.me), a purpose-built AI model.
+Zerly AI is an open-source developer intelligence assistant for VS Code. It helps you understand codebases, visualize architecture, detect risks, explain selected code, and navigate unfamiliar projects — powered by [Zerlino](https://zerly.tinobritty.in), a purpose-built AI model.
 
 **Developer:** [Tino Britty](https://github.com/brittytino)  
 **License:** MIT — free to fork, use, and build on  

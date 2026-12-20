@@ -82,7 +82,7 @@ npm run dev
 
 Set the required environment variables on your server or deployment platform (database URL, GitHub OAuth, Stripe keys). No env files are committed to this repo — do not create `.env` files and commit them.
 
-The extension talks to the backend via `ZERLY_BACKEND_URL` (defaults to `https://zerly.tinobritty.me`).
+The extension talks to the backend via `ZERLY_BACKEND_URL` (defaults to `https://zerly.tinobritty.in`).
 
 ---
 

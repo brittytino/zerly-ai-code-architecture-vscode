@@ -161,7 +161,7 @@ export async function activate(context: vscode.ExtensionContext) {
 
   context.subscriptions.push(
     vscode.commands.registerCommand('zerly.connectZerly', async () => {
-      const connectUrl = `https://zerly.tinobritty.me/connect?autoConnect=1&extensionId=${context.extension.id}&setupProviders=1`;
+      const connectUrl = `https://zerly.tinobritty.in/connect?autoConnect=1&extensionId=${context.extension.id}&setupProviders=1`;
       await vscode.env.openExternal(vscode.Uri.parse(connectUrl));
     })
   );
@@ -388,7 +388,7 @@ export async function activate(context: vscode.ExtensionContext) {
       'Connect Zerly'
     ).then(action => {
       if (action === 'Connect Zerly') {
-        vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.me/connect'));
+        vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.in/connect'));
       }
     });
   }
@@ -450,7 +450,7 @@ async function validateKeyOnStartup(
   if (!key) return;  // No key — user hasn't connected yet
 
   try {
-    const response = await fetch('https://zerly.tinobritty.me/api/status', {
+    const response = await fetch('https://zerly.tinobritty.in/api/status', {
       headers: {
         'Authorization': `Bearer ${key}`,
         'Cache-Control': 'no-store',
@@ -469,7 +469,7 @@ async function validateKeyOnStartup(
         'Reconnect'
       ).then(action => {
         if (action === 'Reconnect') {
-          vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.me/connect'));
+          vscode.env.openExternal(vscode.Uri.parse('https://zerly.tinobritty.in/connect'));
         }
       });
     }
