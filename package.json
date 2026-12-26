@@ -182,7 +182,7 @@
   },
   "dependencies": {
     "@vscode/codicons": "^0.0.44",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
